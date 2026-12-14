@@ -1,6 +1,6 @@
 🚀 Kod-Asistan Projesi
 
-👨‍💻 Proje Yazarı: Muhammed Emir UZUN
+👨‍💻 Proje Yazarı: Emir UZUN
 
 🎯 Projenin Amacı
 
